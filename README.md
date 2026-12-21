@@ -6,7 +6,7 @@
 
 **one bit at a time.**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=8FD08A&center=true&vCenter=true&width=420&lines=low-level+%C2%B7+quiet+code;small+tools%2C+carefully+made;from+bits+to+things)](https://github.com/bitzen)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=8FD08A&center=true&vCenter=true&width=420&lines=low-level+%C2%B7+quiet+code;small+tools%2C+carefully+made;from+bits+to+things)](https://github.com/itsbitzen)
 
 </div>
 
