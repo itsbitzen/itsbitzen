@@ -24,7 +24,7 @@ mode     : build slowly, ship calmly
 
 | repo | what |
 | --- | --- |
-| **[Problem Solving](https://github.com/bitzen/leetcode)** | [Problem Solving in leetcode] |
+| **[Problem Solving](https://github.com/itsbitzen/leetcode)** | [Problem Solving in leetcode] |
 
 ### ◆ Tools
 
@@ -36,8 +36,8 @@ mode     : build slowly, ship calmly
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bitzen&show_icons=true&hide_border=true&bg_color=16201C&title_color=8FD08A&text_color=E9F0EA&icon_color=8FD08A&ring_color=8FD08A" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bitzen&layout=compact&hide_border=true&bg_color=16201C&title_color=8FD08A&text_color=E9F0EA" alt="top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=itsbitzen&show_icons=true&hide_border=true&bg_color=16201C&title_color=8FD08A&text_color=E9F0EA&icon_color=8FD08A&ring_color=8FD08A" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsbitzen&layout=compact&hide_border=true&bg_color=16201C&title_color=8FD08A&text_color=E9F0EA" alt="top languages" />
 
 </div>
 
